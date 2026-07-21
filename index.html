@@ -1,0 +1,1674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VIYANA IT automates your business, saving 60+ hours a week. Workflow automation, IT solutions, and AI-powered growth from Sri Lanka.">
+    <title>VIYANA IT – Business Automation & Growth Solutions | Sri Lanka</title>
+    
+    <!-- Favicon (simple SVG) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232ecc71'/></svg>">
+
+    <!-- Google Fonts with display=swap -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-green: #2ecc71;
+            --primary-green-dark: #27ae60;
+            --primary-green-darker: #1e8449;
+            --dark-text: #2c3e50;
+            --light-text: #5d6d7e;
+            --bg-light: #f9fbfd;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+            --impact-green: #2ecc71;
+            --impact-green-dark: #27ae60;
+            --impact-bg-start: #ffffff;
+            --impact-bg-end: #f0faf4;
+            --impact-border: #c8f0d5;
+            --impact-shadow: rgba(46, 204, 113, 0.12);
+            --impact-label: #5d6d7e;
+            --global-dark-green: #1a6b3c;
+            --global-card-bg: #ffffff;
+            --global-card-border: #d8f1df;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--white);
+            color: var(--dark-text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- Header & Nav --- */
+        header {
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid #eee;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.4rem;
+            color: var(--dark-text);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-green);
+        }
+
+        /* Hamburger menu for mobile */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+            background: none;
+            border: none;
+            padding: 5px;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background: var(--dark-text);
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            padding: 100px 0;
+            display: flex;
+            align-items: center;
+            min-height: 80vh;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+
+        .hero-content h1 span {
+            color: var(--primary-green);
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            color: var(--light-text);
+            margin-bottom: 35px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 16px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-block;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--primary-green);
+            color: #1a3b2b;  /* High contrast dark text */
+        }
+
+        .btn-primary:hover {
+            background: #27ae60;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(46, 204, 113, 0.2);
+        }
+
+        .btn-secondary {
+            border: 2px solid var(--primary-green);
+            color: var(--primary-green);
+            background: transparent;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(46, 204, 113, 0.1);
+        }
+
+        #hero-canvas-container {
+            width: 100%;
+            height: 500px;
+            position: relative;
+            cursor: grab;
+        }
+
+        #hero-canvas-container:active {
+            cursor: grabbing;
+        }
+
+        #hero-canvas-container canvas {
+            display: block;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #128C7E;
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.6);
+        }
+
+        /* Impact bar */
+        .viy-impact-section {
+            padding: 90px 0 80px;
+            background: var(--white);
+        }
+
+        .viy-impact-section .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .viy-impact-section .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+            color: var(--dark-text);
+        }
+
+        .viy-impact-section .section-title p {
+            color: var(--light-text);
+            font-size: 1.05rem;
+        }
+
+        .viy-impact-wrapper {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .viy-impact-bar {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 38px 30px;
+            background: linear-gradient(135deg, var(--impact-bg-start), var(--impact-bg-end));
+            border-radius: 25px;
+            border: 1px solid var(--impact-border);
+            box-shadow: 0 15px 40px var(--impact-shadow);
+            transition: box-shadow 0.4s ease, transform 0.3s ease;
+        }
+
+        .viy-impact-bar:hover {
+            box-shadow: 0 20px 50px rgba(46, 204, 113, 0.18);
+            transform: translateY(-2px);
+        }
+
+        .viy-impact-stat {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            padding: 8px 10px;
+        }
+
+        .viy-impact-stat:not(:last-child)::after {
+            content: "";
+            position: absolute;
+            right: 0;
+            top: 12%;
+            height: 76%;
+            width: 1px;
+            background: #d8eadf;
+            opacity: 0.8;
+        }
+
+        .viy-impact-number {
+            font-size: 46px;
+            font-weight: 800;
+            color: var(--impact-green);
+            transition: color 0.3s ease, transform 0.3s ease;
+            letter-spacing: -1px;
+            line-height: 1.1;
+        }
+
+        .viy-impact-stat:hover .viy-impact-number {
+            color: var(--impact-green-dark);
+            transform: scale(1.08);
+        }
+
+        .viy-impact-label {
+            margin-top: 10px;
+            color: var(--impact-label);
+            font-size: 15px;
+            font-weight: 500;
+            letter-spacing: 0.2px;
+        }
+
+        /* Sri Lanka global section */
+        .viy-global-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #ffffff, #effff5);
+        }
+
+        .viy-global-grid {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 70px;
+        }
+
+        .viy-global-content {
+            width: 45%;
+        }
+
+        .viy-global-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(46, 204, 113, 0.15);
+            color: var(--primary-green);
+            padding: 10px 22px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .viy-global-badge svg {
+            width: 20px;
+            height: 28px;
+        }
+
+        .viy-global-heading {
+            font-size: 48px;
+            color: var(--global-dark-green);
+            line-height: 1.2;
+            font-weight: 700;
+        }
+
+        .viy-global-description {
+            margin-top: 20px;
+            color: var(--light-text);
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .viy-global-card {
+            width: 420px;
+            height: 420px;
+            border-radius: 30px;
+            background: var(--global-card-bg);
+            border: 1px solid var(--global-card-border);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0, 120, 60, 0.15);
+            transition: var(--transition);
+        }
+
+        .viy-global-card:hover {
+            box-shadow: 0 30px 70px rgba(46, 204, 113, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .viy-global-card::before {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(0, 166, 81, 0.25), transparent 70%);
+            animation: viy-global-glow 4s infinite;
+        }
+
+        @keyframes viy-global-glow {
+            50% { transform: scale(1.2); }
+        }
+
+        .viy-global-icon {
+            width: 120px;
+            height: 180px;
+            z-index: 2;
+            animation: viy-global-float 4s infinite ease-in-out;
+        }
+
+        .viy-global-icon path {
+            fill: #1a6b3c;
+            filter: drop-shadow(0 0 25px rgba(46, 204, 113, 0.45));
+        }
+
+        @keyframes viy-global-float {
+            50% { transform: translateY(-12px); }
+        }
+
+        .viy-global-card-title {
+            margin-top: 25px;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--global-dark-green);
+            z-index: 2;
+        }
+
+        .viy-global-card-sub {
+            margin-top: 8px;
+            color: var(--light-text);
+            z-index: 2;
+            font-size: 15px;
+        }
+
+        /* Viyana AI Chatbot */
+        .viy-chatbot-section {
+            padding: 80px 8%;
+            background: linear-gradient(135deg, #ffffff, #effff5);
+        }
+
+        .viy-chatbot-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+        }
+
+        .viy-chatbot-text {
+            width: 45%;
+        }
+
+        .viy-chatbot-badge {
+            display: inline-block;
+            padding: 8px 18px;
+            background: #e8fff1;
+            color: #008f45;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        .viy-chatbot-heading {
+            margin-top: 20px;
+            font-size: 42px;
+            color: #064d2b;
+            line-height: 1.2;
+        }
+
+        .viy-chatbot-description {
+            margin-top: 20px;
+            font-size: 17px;
+            color: #617568;
+            line-height: 1.7;
+        }
+
+        .viy-chatbot-container {
+            width: 380px;
+            height: 520px;
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            border: 1px solid #d8f1df;
+            box-shadow: 0 20px 60px rgba(0, 120, 60, 0.18);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .viy-chatbot-header {
+            background: #008f45;
+            padding: 20px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .viy-chatbot-header h3 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .viy-chatbot-header span {
+            font-size: 13px;
+            opacity: 0.9;
+        }
+
+        .viy-chatbot-status-dot {
+            width: 12px;
+            height: 12px;
+            background: #00ff88;
+            border-radius: 50%;
+        }
+
+        .viy-chatbot-messages {
+            flex: 1;
+            padding: 20px;
+            background: #f7fff9;
+            overflow-y: auto;
+        }
+
+        .viy-chatbot-bot-message,
+        .viy-chatbot-user-message {
+            max-width: 80%;
+            padding: 12px 15px;
+            border-radius: 18px;
+            margin-bottom: 15px;
+            font-size: 14px;
+            line-height: 1.5;
+            word-wrap: break-word;
+        }
+
+        .viy-chatbot-bot-message {
+            background: #e8fff1;
+            color: #064d2b;
+        }
+
+        .viy-chatbot-user-message {
+            background: #008f45;
+            color: white;
+            margin-left: auto;
+        }
+
+        .viy-chatbot-input {
+            display: flex;
+            padding: 15px;
+            border-top: 1px solid #ddd;
+            background: white;
+        }
+
+        .viy-chatbot-input label {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            border: 0;
+        }
+
+        .viy-chatbot-input input {
+            flex: 1;
+            padding: 12px 15px;
+            border-radius: 25px;
+            border: 1px solid #ccc;
+            outline: none;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .viy-chatbot-input button {
+            width: 45px;
+            height: 45px;
+            margin-left: 10px;
+            border: none;
+            border-radius: 50%;
+            background: #008f45;
+            color: white;
+            cursor: pointer;
+            font-size: 18px;
+            transition: background 0.2s;
+        }
+
+        .viy-chatbot-input button:hover {
+            background: #006d35;
+        }
+
+        /* --- Services Section --- */
+        .section-padding { padding: 100px 0; }
+        .bg-light { background: var(--bg-light); }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 10px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px rgba(0,0,0,0.08);
+        }
+
+        .card-icon {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            min-height: 2.5em; /* keep titles aligned */
+        }
+
+        .card p {
+            font-size: 0.9rem;
+            color: var(--light-text);
+            line-height: 1.5;
+            flex: 1;
+        }
+
+        /* --- Reviews --- */
+        .reviews-section {
+            background: linear-gradient(135deg, #f9fbfd 0%, #eef9f1 100%);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .review-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+            position: relative;
+        }
+
+        .review-card:before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 60px;
+            color: var(--primary-green);
+            opacity: 0.2;
+            font-family: serif;
+        }
+
+        .review-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            color: var(--light-text);
+            line-height: 1.7;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary-green);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .author-info h4 { margin-bottom: 5px; }
+        .author-info p {
+            color: var(--light-text);
+            font-size: 0.9rem;
+        }
+
+        .stars {
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+
+        /* --- How It Works --- */
+        .steps {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .step {
+            text-align: center;
+            flex: 1;
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background: var(--primary-green);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-weight: bold;
+        }
+
+        /* --- Contact --- */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: var(--transition);
+            background: white;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .form-status {
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            display: none;
+            aria-live: polite;
+        }
+
+        .form-status.success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            display: block;
+        }
+
+        .form-status.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+            display: block;
+        }
+
+        .contact-info-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .contact-info-item i {
+            color: var(--primary-green);
+            margin-top: 3px;
+        }
+
+        footer {
+            background: var(--dark-text);
+            color: white;
+            padding: 50px 0 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-weight: 700;
+            font-size: 1.4rem;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .copyright {
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 1100px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 968px) {
+            .hero-grid, .contact-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 40px;
+            }
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            .btn-group {
+                justify-content: center;
+            }
+            .steps {
+                flex-direction: column;
+                gap: 40px;
+            }
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 24px;
+            }
+            #hero-canvas-container {
+                height: 400px;
+                order: -1;
+            }
+
+            /* Mobile navigation */
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                gap: 15px;
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+                border-bottom: 2px solid var(--primary-green);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .viy-chatbot-wrapper { flex-direction: column; }
+            .viy-chatbot-text { width: 100%; }
+            .viy-chatbot-heading { font-size: 32px; }
+            .viy-chatbot-container { width: 100%; max-width: 380px; }
+        }
+
+        @media (max-width: 768px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .viy-impact-bar {
+                flex-direction: column;
+                gap: 28px;
+                padding: 32px 24px;
+                border-radius: 20px;
+            }
+            .viy-impact-stat {
+                width: 100%;
+                padding: 4px 0;
+            }
+            .viy-impact-stat:not(:last-child)::after {
+                display: none;
+            }
+            .viy-impact-number {
+                font-size: 38px;
+            }
+            .viy-impact-label {
+                font-size: 14px;
+                margin-top: 6px;
+            }
+            .viy-impact-section {
+                padding: 60px 0 50px;
+            }
+            .viy-global-grid {
+                flex-direction: column;
+                gap: 50px;
+            }
+            .viy-global-content {
+                width: 100%;
+            }
+            .viy-global-heading {
+                font-size: 36px;
+            }
+            .viy-global-card {
+                width: 100%;
+                max-width: 420px;
+                height: auto;
+                padding: 60px 30px;
+            }
+            .viy-global-card::before {
+                width: 200px;
+                height: 200px;
+            }
+            .viy-global-icon {
+                width: 100px;
+                height: 150px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            #hero-canvas-container { height: 350px; }
+            .viy-impact-number { font-size: 34px; }
+            .viy-impact-bar { gap: 24px; padding: 26px 18px; }
+            .viy-global-heading { font-size: 30px; }
+            .viy-global-card { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- WhatsApp floating button -->
+    <a href="#" id="whatsapp-link" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    VIYANA IT
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary" style="padding: 12px 24px;">Get Started</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Automate Your Business. <br><span>Save 60+ Hours.</span><br>Grow Faster.</h1>
+                    <p>We build intelligent workflows that eliminate manual work. Focus on strategy while our systems handle the repetition.</p>
+                    <div class="btn-group">
+                        <a href="#contact" class="btn btn-primary">Free Consultation</a>
+                        <a href="#services" class="btn btn-secondary">Our Solutions</a>
+                    </div>
+                </div>
+                <div id="hero-canvas-container" aria-hidden="true"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Statistics Bar -->
+    <section class="viy-impact-section" id="impact" aria-label="Our Impact Statistics">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Impact</h2>
+                <p>Delivering measurable results for businesses like yours.</p>
+            </div>
+            <div class="viy-impact-wrapper">
+                <div class="viy-impact-bar">
+                    <div class="viy-impact-stat">
+                        <div class="viy-impact-number viy-impact-counter" data-target="25" data-suffix="+" aria-live="polite">0+</div>
+                        <div class="viy-impact-label">Projects Delivered</div>
+                    </div>
+                    <div class="viy-impact-stat">
+                        <div class="viy-impact-number viy-impact-counter" data-target="10" data-suffix="+" aria-live="polite">0+</div>
+                        <div class="viy-impact-label">Digital Solutions</div>
+                    </div>
+                    <div class="viy-impact-stat">
+                        <div class="viy-impact-number viy-impact-counter" data-target="95" data-suffix="%" aria-live="polite">0%</div>
+                        <div class="viy-impact-label">Client Satisfaction</div>
+                    </div>
+                    <div class="viy-impact-stat">
+                        <div class="viy-impact-number">Global</div>
+                        <div class="viy-impact-label">Technology Vision</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sri Lankan Company / Global Reach -->
+    <section class="viy-global-section" id="global-reach">
+        <div class="container">
+            <div class="viy-global-grid">
+                <div class="viy-global-content">
+                    <div class="viy-global-badge">
+                        <svg viewBox="0 0 100 160" aria-hidden="true">
+                            <path d="M50 5 C25 25 18 60 25 95 C30 125 45 150 50 155 C55 150 70 125 75 95 C82 60 75 25 50 5Z M50 35 C38 55 35 85 50 120 C65 85 62 55 50 35Z"/>
+                        </svg>
+                        Sri Lankan Company
+                    </div>
+                    <h2 class="viy-global-heading">Built in Sri Lanka, Connecting with the World</h2>
+                    <p class="viy-global-description">Delivering innovative digital solutions, automation systems and modern technology services from Sri Lanka to the global stage.</p>
+                </div>
+                <div class="viy-global-card">
+                    <svg class="viy-global-icon" viewBox="0 0 100 160" aria-hidden="true">
+                        <path d="M50 5 C25 25 18 60 25 95 C30 125 45 150 50 155 C55 150 70 125 75 95 C82 60 75 25 50 5Z M50 35 C38 55 35 85 50 120 C65 85 62 55 50 35Z"/>
+                    </svg>
+                    <div class="viy-global-card-title">Sri Lankan Technology</div>
+                    <div class="viy-global-card-sub">Innovation • Automation • Sustainability</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Viyana AI Chatbot Section -->
+    <section class="viy-chatbot-section" id="ai-chatbot">
+        <div class="viy-chatbot-wrapper">
+            <div class="viy-chatbot-text">
+                <div class="viy-chatbot-badge">Viyana AI Assistant</div>
+                <h2 class="viy-chatbot-heading">Smart Digital Support For Your Business</h2>
+                <p class="viy-chatbot-description">Ask about Viyana IT services, automation, web development and digital solutions. Our AI assistant will help you soon.</p>
+            </div>
+            <div class="viy-chatbot-container">
+                <div class="viy-chatbot-header">
+                    <div>
+                        <h3>Viyana AI</h3>
+                        <span>Online Assistant</span>
+                    </div>
+                    <div class="viy-chatbot-status-dot"></div>
+                </div>
+                <div class="viy-chatbot-messages" id="viyChatMessages">
+                    <div class="viy-chatbot-bot-message">Hello! Welcome to Viyana IT. How can I help you today?</div>
+                </div>
+                <div class="viy-chatbot-input">
+                    <label for="viyUserMessage">Type your message</label>
+                    <input id="viyUserMessage" type="text" placeholder="Type your message..." onkeypress="viyChatEnterSend(event)">
+                    <button onclick="viyChatSendMessage()" aria-label="Send message">➤</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Automation Ecosystem</h2>
+                <p>Everything you need to run your business on autopilot.</p>
+            </div>
+            <div class="services-grid">
+                <div class="card">
+                    <span class="card-icon"><i class="fas fa-cogs"></i></span>
+                    <h3>Workflow Automation</h3>
+                    <p>Connect your tools and move data automatically between apps.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon"><i class="fas fa-desktop"></i></span>
+                    <h3>Computer Hardware &amp; IT Consultation</h3>
+                    <p>Expert advice and hardware solutions to power your business infrastructure.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon"><i class="fas fa-chart-line"></i></span>
+                    <h3>Business Solutions</h3>
+                    <p>Tailored strategies and systems to optimize your operations.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon"><i class="fas fa-network-wired"></i></span>
+                    <h3>Enterprise &amp; Home Network Solutions</h3>
+                    <p>Secure, reliable networking for your entire organization.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon"><i class="fas fa-shield-alt"></i></span>
+                    <h3>Smart Security &amp; CCTV</h3>
+                    <p>Advanced surveillance and security systems for peace of mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section-padding reviews-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Clients Say</h2>
+                <p>Real feedback from businesses we've helped.</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"VIYANA IT automated our inventory tracking and saved us at least 15 hours a week. Their team understood our needs perfectly."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">RM</div>
+                        <div class="author-info">
+                            <h4>Ravindu M.</h4>
+                            <p>Operations Manager, Colombo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"The network solution they designed for our office is rock-solid. Professional, quick, and very supportive."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">SD</div>
+                        <div class="author-info">
+                            <h4>Samantha D.</h4>
+                            <p>CEO, TechStart Ltd</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Their chatbot integration handled customer queries after hours. Highly recommended for any business wanting to grow."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">KP</div>
+                        <div class="author-info">
+                            <h4>Kavindu P.</h4>
+                            <p>Founder, DigiMart</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section-padding">
+        <div class="container">
+            <div class="section-title"><h2>How It Works</h2></div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Audit</h4>
+                    <p>We map your current tasks and identify automation opportunities.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Design</h4>
+                    <p>We architect the solution tailored to your business needs.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Deploy</h4>
+                    <p>We integrate the systems and provide training for your team.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-padding bg-light">
+        <div class="container">
+            <div class="contact-grid">
+                <div>
+                    <h2>Ready to start?</h2>
+                    <p>Fill out the form and our automation experts will reach out within 24 hours.</p>
+                    <br>
+                    <div id="contact-info-container">
+                        <div class="contact-info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div><strong>Email:</strong><br><span id="contact-email">growth@viyanait.com</span></div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div><strong>WhatsApp:</strong><br><span id="contact-whatsapp">+94 74 053 7552</span></div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-phone"></i>
+                            <div><strong>Phone:</strong><br><span id="contact-phone">+94 74 053 7552</span></div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div><strong>Address:</strong><br><span id="contact-address">No 84/02, Peterhill Watha, Halpe, Katana (Online Based)</span></div>
+                        </div>
+                    </div>
+                    <br>
+                    <p><i>We respond within 2 hours during business days.</i></p>
+                </div>
+                <form id="contact-form">
+                    <div id="form-status" class="form-status" role="status"></div>
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="Your full name" required>
+                    <label for="email">Work Email</label>
+                    <input type="email" id="email" placeholder="you@company.com" required>
+                    <label for="company">Company Name</label>
+                    <input type="text" id="company" placeholder="Your company">
+                    <label for="business-type">Business Type</label>
+                    <select id="business-type" required>
+                        <option value="">Select Business Type</option>
+                        <option value="small">Small Business (1-50 employees)</option>
+                        <option value="medium">Medium Enterprise (50-500 employees)</option>
+                        <option value="corporate">Corporate (500+ employees)</option>
+                    </select>
+                    <label for="message">Tell us about your bottlenecks</label>
+                    <textarea id="message" rows="5" placeholder="What manual tasks would you like to automate?" required></textarea>
+                    <button type="submit" class="btn btn-primary" style="width:100%">Send Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">VIYANA IT</div>
+                    <p>Business Automation Specialists</p>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li><a href="#services" style="color: #ccc; text-decoration: none;">Services</a></li>
+                        <li><a href="#reviews" style="color: #ccc; text-decoration: none;">Reviews</a></li>
+                        <li><a href="#contact" style="color: #ccc; text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact Info</h3>
+                    <p style="margin-top: 15px; color: #ccc;">
+                        <i class="fas fa-envelope"></i> <span id="footer-email">growth@viyanait.com</span><br>
+                        <i class="fas fa-phone"></i> <span id="footer-phone">+94 74 053 7552</span><br>
+                        <i class="fas fa-map-marker-alt"></i> <span id="footer-address">No 84/02, Peterhill Watha, Halpe, Katana</span>
+                    </p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="current-year"></span> VIYANA IT. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js library (loaded synchronously before the animation code) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <script>
+        // Business configuration
+        const businessConfig = {
+            whatsappNumber: "94740537552",
+            email: "itviyana@gmail.com",
+            phone: "+94740537552",
+            address: "No 84/02, Peterhill Watha, Halpe, Katana (Online Based Company)",
+            formEndpoint: "", // Replace with real endpoint (e.g., Formspree, Netlify)
+            whatsappMessage: "Hi VIYANA IT, I'm interested in your automation services. Can you help me?"
+        };
+
+        // Format Sri Lankan phone numbers cleanly
+        function formatPhoneNumber(phone) {
+            const cleaned = phone.replace(/\D/g, '');
+            if (cleaned.startsWith('94') && cleaned.length >= 11) {
+                const operator = cleaned.substring(2, 4);
+                const part1 = cleaned.substring(4, 7);
+                const part2 = cleaned.substring(7, 11);
+                return `+94 ${operator} ${part1} ${part2}`;
+            }
+            return phone; // fallback
+        }
+
+        // Populate contact info and WhatsApp link
+        function initializeContactInfo() {
+            document.getElementById('contact-email').textContent = businessConfig.email;
+            document.getElementById('contact-whatsapp').textContent = formatPhoneNumber(businessConfig.whatsappNumber);
+            document.getElementById('contact-phone').textContent = formatPhoneNumber(businessConfig.phone);
+            document.getElementById('contact-address').textContent = businessConfig.address;
+            document.getElementById('footer-email').textContent = businessConfig.email;
+            document.getElementById('footer-phone').textContent = formatPhoneNumber(businessConfig.phone);
+            document.getElementById('footer-address').textContent = businessConfig.address;
+
+            const whatsappLink = document.getElementById('whatsapp-link');
+            let formattedNumber = businessConfig.whatsappNumber.replace(/\D/g, '');
+            if (formattedNumber.startsWith('+')) formattedNumber = formattedNumber.substring(1);
+            whatsappLink.href = `https://wa.me/${formattedNumber}?text=${encodeURIComponent(businessConfig.whatsappMessage)}`;
+        }
+
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        document.addEventListener('DOMContentLoaded', initializeContactInfo);
+
+        // Mobile hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        hamburger.addEventListener('click', () => {
+            const expanded = hamburger.getAttribute('aria-expanded') === 'true' || false;
+            hamburger.setAttribute('aria-expanded', !expanded);
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when a link is clicked (improves UX)
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Contact form submission (demo – replace with real backend)
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formStatus = document.getElementById('form-status');
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const formData = {
+                name: document.getElementById('name').value.trim(),
+                email: document.getElementById('email').value.trim(),
+                company: document.getElementById('company').value.trim(),
+                businessType: document.getElementById('business-type').value,
+                message: document.getElementById('message').value.trim()
+            };
+
+            if (!formData.name || !formData.email || !formData.businessType || !formData.message) {
+                formStatus.className = 'form-status error';
+                formStatus.innerHTML = '<i class="fas fa-exclamation-circle"></i> Please fill in all required fields.';
+                return;
+            }
+
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+            submitBtn.disabled = true;
+
+            // Simulate submission – replace with fetch() to your endpoint
+            setTimeout(() => {
+                formStatus.className = 'form-status success';
+                formStatus.innerHTML = `<i class="fas fa-check-circle"></i> Thank you, ${formData.name}! We'll contact you within 24 hours.`;
+                document.getElementById('contact-form').reset();
+                submitBtn.innerHTML = 'Send Request';
+                submitBtn.disabled = false;
+                setTimeout(() => { formStatus.style.display = 'none'; }, 5000);
+            }, 1500);
+        });
+
+        // Scroll reveal animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.card, .step, .review-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Impact counters
+        (function() {
+            const section = document.querySelector('.viy-impact-section');
+            const counters = document.querySelectorAll('.viy-impact-counter');
+            if (!section || !counters.length) return;
+            let animated = false;
+
+            function animateCounter(el) {
+                const target = parseInt(el.dataset.target, 10);
+                const suffix = el.dataset.suffix || '';
+                const duration = 1800;
+                const startTime = performance.now();
+
+                function update(ts) {
+                    const progress = Math.min((ts - startTime) / duration, 1);
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    el.textContent = Math.floor(eased * target) + suffix;
+                    if (progress < 1) requestAnimationFrame(update);
+                    else el.textContent = target + suffix;
+                }
+                requestAnimationFrame(update);
+            }
+
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !animated) {
+                        animated = true;
+                        counters.forEach(animateCounter);
+                        obs.unobserve(section);
+                    }
+                });
+            }, { threshold: 0.25 });
+            obs.observe(section);
+        })();
+
+        // Viyana Chatbot (safe DOM manipulation)
+        function viyChatEnterSend(event) {
+            if (event.key === "Enter") {
+                viyChatSendMessage();
+            }
+        }
+
+        function viyChatSendMessage() {
+            const input = document.getElementById("viyUserMessage");
+            const message = input.value.trim();
+            if (message === "") return;
+
+            const chat = document.getElementById("viyChatMessages");
+            const userDiv = document.createElement('div');
+            userDiv.className = 'viy-chatbot-user-message';
+            userDiv.textContent = message; // XSS-safe
+            chat.appendChild(userDiv);
+
+            input.value = "";
+
+            setTimeout(() => {
+                const botDiv = document.createElement('div');
+                botDiv.className = 'viy-chatbot-bot-message';
+                botDiv.textContent = "Our AI Assistant is currently being configured. Please contact Viyana IT through WhatsApp for immediate assistance.";
+                chat.appendChild(botDiv);
+                chat.scrollTop = chat.scrollHeight;
+            }, 800);
+        }
+
+        // ========== SOURCE PROTECTION (as requested) ==========
+        // Disable right-click context menu
+        document.addEventListener('contextmenu', e => { e.preventDefault(); return false; });
+
+        // Block F12, Ctrl+U, Ctrl+Shift+I, etc.
+        document.addEventListener('keydown', function(e) {
+            if (e.keyCode === 123 || 
+                (e.ctrlKey && e.shiftKey && (e.keyCode === 73 || e.keyCode === 74 || e.keyCode === 67)) ||
+                (e.ctrlKey && (e.keyCode === 85 || e.keyCode === 83 || e.keyCode === 80)) ||
+                (e.keyCode === 73 && (e.metaKey || e.winKey)) || 
+                (e.altKey && e.keyCode === 93)) {
+                e.preventDefault();
+                return false;
+            }
+        });
+
+        // Disable text selection on non-input elements
+        document.addEventListener('selectstart', e => {
+            if (!['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)) {
+                e.preventDefault();
+                return false;
+            }
+        });
+
+        // Prevent iframe embedding (clickjacking)
+        if (window.self !== window.top) {
+            window.top.location = window.self.location;
+        }
+
+        // Disable copy/paste/cut/drag on non-inputs
+        ['dragstart','touchstart','copy','paste','cut'].forEach(ev => {
+            document.addEventListener(ev, e => {
+                if (e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
+                    e.preventDefault();
+                    return false;
+                }
+            });
+        });
+
+        // Console override (masks output)
+        (function() {
+            ['log','warn','error','info','debug','table','dir'].forEach(m => console[m] = function(){});
+        })();
+        // ========== END SOURCE PROTECTION ==========
+
+        // Three.js Animation (now runs correctly because THREE is already loaded)
+        (function() {
+            const container = document.getElementById('hero-canvas-container');
+            if (!container) return;
+
+            const ANIMATION_CONFIG = {
+                coreSize: 1.0, coreDetail: 2, coreRotationSpeedX: 0.004, coreRotationSpeedY: 0.006,
+                innerSize: 0.5, innerPulseSpeed: 0.002, innerPulseAmount: 0.08,
+                particleCount: 200, particleSize: 0.02, particleSpread: 3.5, particleFloatSpeed: 0.0008,
+                orbitCount: 3, orbitParticles: 40, orbitRadius: 1.8, orbitSpeed: 0.003,
+                neuralConnections: 15, neuralSpeed: 0.002, mouseInfluence: 0.3, autoRotateSpeed: 0.001,
+                mobileParticleRatio: 0.5, mobileBreakpoint: 768
+            };
+
+            const isMobile = window.innerWidth <= ANIMATION_CONFIG.mobileBreakpoint;
+            const particleCount = isMobile ? Math.floor(ANIMATION_CONFIG.particleCount * ANIMATION_CONFIG.mobileParticleRatio) : ANIMATION_CONFIG.particleCount;
+            const orbitParticleCount = isMobile ? Math.floor(ANIMATION_CONFIG.orbitParticles * ANIMATION_CONFIG.mobileParticleRatio) : ANIMATION_CONFIG.orbitParticles;
+
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 100);
+            camera.position.z = 5.5;
+
+            const renderer = new THREE.WebGLRenderer({ antialias: !isMobile, alpha: true });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            renderer.setClearColor(0x000000, 0);
+            container.appendChild(renderer.domElement);
+
+            const mouse = { x: 0, y: 0 };
+            const targetMouse = { x: 0, y: 0 };
+
+            container.addEventListener('mousemove', (event) => {
+                const rect = container.getBoundingClientRect();
+                targetMouse.x = ((event.clientX - rect.left) / container.clientWidth) * 2 - 1;
+                targetMouse.y = -((event.clientY - rect.top) / container.clientHeight) * 2 + 1;
+            });
+            container.addEventListener('mouseleave', () => { targetMouse.x = 0; targetMouse.y = 0; });
+            container.addEventListener('touchmove', (event) => {
+                if (event.touches.length === 1) {
+                    const rect = container.getBoundingClientRect();
+                    targetMouse.x = ((event.touches[0].clientX - rect.left) / container.clientWidth) * 2 - 1;
+                    targetMouse.y = -((event.touches[0].clientY - rect.top) / container.clientHeight) * 2 + 1;
+                }
+            }, { passive: true });
+            container.addEventListener('touchend', () => { targetMouse.x = 0; targetMouse.y = 0; });
+
+            const coreGeometry = new THREE.IcosahedronGeometry(ANIMATION_CONFIG.coreSize, ANIMATION_CONFIG.coreDetail);
+            const coreMaterial = new THREE.MeshBasicMaterial({ color: 0x22c55e, wireframe: true, transparent: true, opacity: 0.75 });
+            const core = new THREE.Mesh(coreGeometry, coreMaterial);
+            scene.add(core);
+
+            const outerRingGeometry = new THREE.IcosahedronGeometry(ANIMATION_CONFIG.coreSize * 1.3, 1);
+            const outerRingMaterial = new THREE.MeshBasicMaterial({ color: 0x86efac, wireframe: true, transparent: true, opacity: 0.3 });
+            const outerRing = new THREE.Mesh(outerRingGeometry, outerRingMaterial);
+            scene.add(outerRing);
+
+            const innerGeometry = new THREE.SphereGeometry(ANIMATION_CONFIG.innerSize, 32, 32);
+            const innerMaterial = new THREE.MeshBasicMaterial({ color: 0xbbf7d0, transparent: true, opacity: 0.65 });
+            const inner = new THREE.Mesh(innerGeometry, innerMaterial);
+            scene.add(inner);
+
+            const particles = [];
+            const particleData = [];
+            for (let i = 0; i < particleCount; i++) {
+                const geometry = new THREE.SphereGeometry(ANIMATION_CONFIG.particleSize, 8, 8);
+                const material = new THREE.MeshBasicMaterial({ color: 0x86efac, transparent: true, opacity: 0.8 });
+                const particle = new THREE.Mesh(geometry, material);
+                const theta = Math.random() * Math.PI * 2;
+                const phi = Math.acos(2 * Math.random() - 1);
+                const radius = ANIMATION_CONFIG.particleSpread * (0.5 + Math.random() * 0.5);
+                particle.position.set(radius * Math.sin(phi) * Math.cos(theta), radius * Math.sin(phi) * Math.sin(theta), radius * Math.cos(phi));
+                particles.push(particle);
+                particleData.push({ initialY: particle.position.y, speed: Math.random() * 0.5 + 0.5, amplitude: Math.random() * 0.3 + 0.1, phase: Math.random() * Math.PI * 2 });
+                scene.add(particle);
+            }
+
+            const orbitGroups = [];
+            for (let ring = 0; ring < ANIMATION_CONFIG.orbitCount; ring++) {
+                const orbitParticles = [];
+                const ringAngle = (ring / ANIMATION_CONFIG.orbitCount) * Math.PI;
+                const ringTilt = (ring * 0.5) * Math.PI / 3;
+                for (let i = 0; i < orbitParticleCount; i++) {
+                    const geometry = new THREE.SphereGeometry(ANIMATION_CONFIG.particleSize * 1.2, 6, 6);
+                    const colors = [0x4ade80, 0x22c55e, 0x16a34a];
+                    const material = new THREE.MeshBasicMaterial({ color: colors[ring % colors.length], transparent: true, opacity: 0.7 });
+                    const particle = new THREE.Mesh(geometry, material);
+                    particle.userData = { orbitRadius: ANIMATION_CONFIG.orbitRadius + (Math.random() - 0.5) * 0.3, angle: (i / orbitParticleCount) * Math.PI * 2, speed: ANIMATION_CONFIG.orbitSpeed * (0.8 + Math.random() * 0.4), ringTilt, ringAngle };
+                    orbitParticles.push(particle);
+                    scene.add(particle);
+                }
+                orbitGroups.push(orbitParticles);
+            }
+
+            const neuralLines = [];
+            for (let i = 0; i < ANIMATION_CONFIG.neuralConnections; i++) {
+                const startIdx = Math.floor(Math.random() * particles.length);
+                let endIdx = Math.floor(Math.random() * particles.length);
+                while (endIdx === startIdx && particles.length > 1) endIdx = Math.floor(Math.random() * particles.length);
+                const points = [];
+                const segments = 20;
+                for (let j = 0; j <= segments; j++) {
+                    const t = j / segments;
+                    const mid = new THREE.Vector3().lerpVectors(particles[startIdx].position, particles[endIdx].position, t);
+                    const offset = Math.sin(t * Math.PI) * 0.5;
+                    mid.x += offset * (Math.random() - 0.5); mid.y += offset * (Math.random() - 0.5); mid.z += offset * (Math.random() - 0.5);
+                    points.push(mid.x, mid.y, mid.z);
+                }
+                const lineGeo = new THREE.BufferGeometry();
+                lineGeo.setAttribute('position', new THREE.Float32BufferAttribute(points, 3));
+                const lineMat = new THREE.LineBasicMaterial({ color: 0x86efac, transparent: true, opacity: 0.2 });
+                const line = new THREE.Line(lineGeo, lineMat);
+                line.userData = { startParticle: startIdx, endParticle: endIdx, speed: ANIMATION_CONFIG.neuralSpeed * (0.5 + Math.random()) };
+                neuralLines.push(line);
+                scene.add(line);
+            }
+
+            function animate() {
+                requestAnimationFrame(animate);
+                const time = Date.now() * 0.001;
+                mouse.x += (targetMouse.x - mouse.x) * 0.05; mouse.y += (targetMouse.y - mouse.y) * 0.05;
+                core.rotation.x += ANIMATION_CONFIG.coreRotationSpeedX + mouse.y * ANIMATION_CONFIG.mouseInfluence * 0.01;
+                core.rotation.y += ANIMATION_CONFIG.coreRotationSpeedY + mouse.x * ANIMATION_CONFIG.mouseInfluence * 0.01;
+                outerRing.rotation.x -= ANIMATION_CONFIG.coreRotationSpeedX * 0.7; outerRing.rotation.y -= ANIMATION_CONFIG.coreRotationSpeedY * 0.7; outerRing.rotation.z += ANIMATION_CONFIG.autoRotateSpeed;
+                inner.scale.setScalar(1 + Math.sin(time * ANIMATION_CONFIG.innerPulseSpeed * 1000) * ANIMATION_CONFIG.innerPulseAmount);
+                particles.forEach((p, i) => {
+                    const d = particleData[i];
+                    p.position.y += Math.sin(time * d.speed + d.phase) * d.amplitude * 0.001;
+                    if (Math.abs(p.position.y) > ANIMATION_CONFIG.particleSpread) p.position.y = Math.sign(p.position.y) * ANIMATION_CONFIG.particleSpread * 0.9;
+                });
+                orbitGroups.forEach(group => group.forEach(p => {
+                    const d = p.userData;
+                    d.angle += d.speed;
+                    const x = Math.cos(d.angle) * d.orbitRadius;
+                    const y = Math.sin(d.angle) * d.orbitRadius * Math.cos(d.ringTilt);
+                    const z = Math.sin(d.angle) * d.orbitRadius * Math.sin(d.ringTilt);
+                    const cosA = Math.cos(d.ringAngle), sinA = Math.sin(d.ringAngle);
+                    p.position.set(x * cosA - z * sinA, y, x * sinA + z * cosA);
+                }));
+                neuralLines.forEach(line => {
+                    const start = particles[line.userData.startParticle].position;
+                    const end = particles[line.userData.endParticle].position;
+                    const pos = line.geometry.attributes.position.array;
+                    for (let j = 0; j <= pos.length/3 - 1; j++) {
+                        const t = j / (pos.length/3 - 1);
+                        const idx = j * 3;
+                        pos[idx] = start.x + (end.x - start.x) * t;
+                        pos[idx+1] = start.y + (end.y - start.y) * t;
+                        pos[idx+2] = start.z + (end.z - start.z) * t;
+                        pos[idx+1] += Math.sin(t * Math.PI) * 0.3 * Math.sin(time * line.userData.speed * 1000 + j);
+                    }
+                    line.geometry.attributes.position.needsUpdate = true;
+                });
+                camera.position.x += (mouse.x * 0.2 - camera.position.x) * 0.02;
+                camera.position.y += (-mouse.y * 0.2 - camera.position.y) * 0.02;
+                camera.lookAt(0, 0, 0);
+                renderer.render(scene, camera);
+            }
+
+            window.addEventListener('resize', () => {
+                const w = container.clientWidth, h = container.clientHeight;
+                if (w && h) { camera.aspect = w/h; camera.updateProjectionMatrix(); renderer.setSize(w, h); }
+            });
+
+            animate();
+        })();
+    </script>
+</body>
+</html>
